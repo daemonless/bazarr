@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T16:27:48Z",
+  "generated": "2026-12-26T23:22:11Z",
   "image": "bazarr",
   "tags": {
     "latest": {
       "app_version": "v1.6.3",
       "arch": "amd64",
-      "generated": "2026-12-26T16:26:56Z",
+      "generated": "2026-12-26T23:19:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1906,9 +1906,9 @@
       }
     },
     "pkg": {
-      "app_version": "1.6.2",
+      "app_version": "1.6.3",
       "arch": "amd64",
-      "generated": "2026-12-26T16:25:33Z",
+      "generated": "2026-12-26T23:19:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2183,7 +2183,7 @@
               "GPLv3"
             ],
             "name": "bazarr",
-            "version": "1.6.2"
+            "version": "1.6.3"
           },
           {
             "licenses": [
@@ -3134,7 +3134,7 @@
           {
             "name": "APScheduler",
             "purl": "",
-            "version": "3.11.2"
+            "version": "3.11.3"
           },
           {
             "name": "Flask",
@@ -3154,7 +3154,7 @@
           {
             "name": "Flask-SocketIO",
             "purl": "",
-            "version": "5.6.1"
+            "version": "5.7.0"
           },
           {
             "name": "Jinja2",
@@ -3169,22 +3169,22 @@
           {
             "name": "Mako",
             "purl": "",
-            "version": "1.3.12"
+            "version": "1.4.3"
           },
           {
             "name": "Markdown",
             "purl": "",
-            "version": "3.10.2"
+            "version": "3.10.3"
           },
           {
             "name": "MarkupSafe",
             "purl": "",
-            "version": "3.0.3"
+            "version": "3.0.4"
           },
           {
             "name": "PlexAPI",
             "purl": "",
-            "version": "4.18.0"
+            "version": "4.18.3"
           },
           {
             "name": "PySocks",
@@ -3199,7 +3199,7 @@
           {
             "name": "Pygments",
             "purl": "",
-            "version": "2.20.0"
+            "version": "2.21.0"
           },
           {
             "name": "SQLAlchemy",
@@ -3214,12 +3214,12 @@
           {
             "name": "Werkzeug",
             "purl": "",
-            "version": "3.1.8"
+            "version": "3.1.9"
           },
           {
             "name": "alembic",
             "purl": "",
-            "version": "1.18.4"
+            "version": "1.20.1"
           },
           {
             "name": "aniso8601",
@@ -3234,7 +3234,7 @@
           {
             "name": "apprise",
             "purl": "",
-            "version": "1.11.0"
+            "version": "2.1.0"
           },
           {
             "name": "attrs",
@@ -3274,22 +3274,22 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.6.17"
+            "version": "2026.10.23"
           },
           {
             "name": "chardet",
             "purl": "",
-            "version": "7.4.3"
+            "version": "7.7.0"
           },
           {
             "name": "charset-normalizer",
             "purl": "",
-            "version": "3.4.7"
+            "version": "3.5.2"
           },
           {
             "name": "click",
             "purl": "",
-            "version": "8.4.1"
+            "version": "8.5.0"
           },
           {
             "name": "cloudscraper",
@@ -3329,12 +3329,17 @@
           {
             "name": "dynaconf",
             "purl": "",
-            "version": "3.2.13"
+            "version": "3.3.5"
+          },
+          {
+            "name": "ecdsa",
+            "purl": "",
+            "version": "0.19.2"
           },
           {
             "name": "emoji",
             "purl": "",
-            "version": "2.15.0"
+            "version": "2.16.0"
           },
           {
             "name": "enzyme",
@@ -3359,7 +3364,7 @@
           {
             "name": "ffsubsync",
             "purl": "",
-            "version": "0.5.0"
+            "version": "0.5.1"
           },
           {
             "name": "filetype",
@@ -3399,7 +3404,7 @@
           {
             "name": "guessit",
             "purl": "",
-            "version": "3.8.0"
+            "version": "4.4.0"
           },
           {
             "name": "h11",
@@ -3414,7 +3419,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.18"
+            "version": "3.20"
           },
           {
             "name": "importlib_metadata",
@@ -3429,12 +3434,17 @@
           {
             "name": "inflect",
             "purl": "",
-            "version": "7.5.0"
+            "version": "7.6.0"
           },
           {
             "name": "itsdangerous",
             "purl": "",
             "version": "2.2.0"
+          },
+          {
+            "name": "json_repair",
+            "purl": "",
+            "version": "0.64.9"
           },
           {
             "name": "json_tricks",
@@ -3449,7 +3459,7 @@
           {
             "name": "knowit",
             "purl": "",
-            "version": "0.5.11"
+            "version": "0.7.1"
           },
           {
             "name": "lxml",
@@ -3459,7 +3469,7 @@
           {
             "name": "msgpack",
             "purl": "",
-            "version": "1.2.1"
+            "version": "1.2.3"
           },
           {
             "name": "numpy",
@@ -3469,7 +3479,7 @@
           {
             "name": "oauthlib",
             "purl": "",
-            "version": "3.3.1"
+            "version": "4.0.0"
           },
           {
             "name": "olefile",
@@ -3489,7 +3499,12 @@
           {
             "name": "platformdirs",
             "purl": "",
-            "version": "4.10.0"
+            "version": "4.12.4"
+          },
+          {
+            "name": "pyasn1",
+            "purl": "",
+            "version": "0.6.5"
           },
           {
             "name": "pycountry",
@@ -3499,7 +3514,7 @@
           {
             "name": "pydantic",
             "purl": "",
-            "version": "1.10.14"
+            "version": "2.14.1"
           },
           {
             "name": "pyjsparser",
@@ -3514,7 +3529,7 @@
           {
             "name": "pyparsing",
             "purl": "",
-            "version": "3.3.2"
+            "version": "3.3.3"
           },
           {
             "name": "pyrsistent",
@@ -3539,32 +3554,37 @@
           {
             "name": "python-dateutil",
             "purl": "",
-            "version": "2.9.0.post0"
+            "version": "3.0.0"
           },
           {
             "name": "python-engineio",
             "purl": "",
-            "version": "4.13.2"
+            "version": "4.14.0"
+          },
+          {
+            "name": "python-jose",
+            "purl": "",
+            "version": "3.5.0"
           },
           {
             "name": "python-socketio",
             "purl": "",
-            "version": "5.16.3"
+            "version": "5.17.0"
           },
           {
             "name": "pytz",
             "purl": "",
-            "version": "2026.2"
+            "version": "2026.5"
           },
           {
             "name": "rarfile",
             "purl": "",
-            "version": "4.2"
+            "version": "4.5"
           },
           {
             "name": "rebulk",
             "purl": "",
-            "version": "3.2.0"
+            "version": "6.0.1"
           },
           {
             "name": "referencing",
@@ -3597,9 +3617,14 @@
             "version": "15.0.0"
           },
           {
+            "name": "rsa",
+            "purl": "",
+            "version": "4.9.1"
+          },
+          {
             "name": "semver",
             "purl": "",
-            "version": "3.0.4"
+            "version": "3.1.0"
           },
           {
             "name": "setuptools",
@@ -3619,7 +3644,7 @@
           {
             "name": "soupsieve",
             "purl": "",
-            "version": "2.8.4"
+            "version": "2.10"
           },
           {
             "name": "sqlite3",
@@ -3654,37 +3679,37 @@
           {
             "name": "tomli",
             "purl": "",
-            "version": "2.4.1"
+            "version": "2.5.0"
           },
           {
             "name": "tqdm",
             "purl": "",
-            "version": "4.68.3"
+            "version": "4.70.1"
           },
           {
             "name": "trakit",
             "purl": "",
-            "version": "0.2.5"
+            "version": "0.4.0"
           },
           {
             "name": "typing_extensions",
             "purl": "",
-            "version": "4.15.0"
+            "version": "4.16.0"
           },
           {
             "name": "tzdata",
             "purl": "",
-            "version": "2026.2"
+            "version": "2026.5"
           },
           {
             "name": "tzlocal",
             "purl": "",
-            "version": "5.4.3"
+            "version": "5.4.5"
           },
           {
             "name": "urllib3",
             "purl": "",
-            "version": "2.7.0"
+            "version": "2.8.0"
           },
           {
             "name": "waitress",
@@ -3694,12 +3719,12 @@
           {
             "name": "wcwidth",
             "purl": "",
-            "version": "0.8.1"
+            "version": "0.9.4"
           },
           {
             "name": "webencodings",
             "purl": "",
-            "version": "0.5.1"
+            "version": "0.6.1"
           },
           {
             "name": "webrtcvad",
@@ -3709,7 +3734,7 @@
           {
             "name": "websocket-client",
             "purl": "",
-            "version": "1.9.0"
+            "version": "1.9.2"
           },
           {
             "name": "whichcraft",
@@ -3724,7 +3749,7 @@
           {
             "name": "zipp",
             "purl": "",
-            "version": "4.1.0"
+            "version": "4.1.2"
           }
         ],
         "ruby": [],
@@ -3738,16 +3763,16 @@
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 119,
+        "python": 124,
         "ruby": 0,
         "rust": 0,
-        "total": 289
+        "total": 294
       }
     },
     "pkg-latest": {
       "app_version": "1.6.3",
       "arch": "amd64",
-      "generated": "2026-12-26T16:22:13Z",
+      "generated": "2026-12-26T23:20:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
